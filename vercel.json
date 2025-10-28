@@ -4,7 +4,10 @@
   "builds": [
     {
       "src": "pizzaz_server_python/main.py",
-      "use": "@vercel/python"
+      "use": "@vercel/python",
+      "config": {
+        "includeFiles": "assets/**"
+      }
     }
   ],
   "routes": [
