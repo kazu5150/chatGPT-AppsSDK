@@ -305,6 +305,13 @@ try:
 except Exception:
     pass
 
+# Mount static files for serving widget assets
+try:
+    from starlette.staticfiles import StaticFiles
+    app.mount("/assets", StaticFiles(directory=str(ASSETS_DIR)), name="assets")
+except Exception:
+    pass
+
 
 if __name__ == "__main__":
     import uvicorn
